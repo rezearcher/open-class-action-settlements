@@ -1,6 +1,6 @@
 # Open class action settlements
 
-38 open US class action settlements, soonest claim deadline first. Updated 2026-11-28 by an automated daily job.
+38 open US class action settlements, soonest claim deadline first. Updated 2026-11-29 by an automated daily job.
 
 Browse them at **[ClaimFinder: open settlements by deadline](https://claimfinder.greyridgesignals.ai/settlements)**, or use [`settlements.csv`](settlements.csv) or [`settlements.json`](settlements.json).
 
