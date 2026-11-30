@@ -1,6 +1,6 @@
 # Open class action settlements
 
-38 open US class action settlements, soonest claim deadline first. Updated 2026-11-29 by an automated daily job.
+34 open US class action settlements, soonest claim deadline first. Updated 2026-11-30 by an automated daily job.
 
 Browse them at **[ClaimFinder: open settlements by deadline](https://claimfinder.greyridgesignals.ai/settlements)**, or use [`settlements.csv`](settlements.csv) or [`settlements.json`](settlements.json).
 
@@ -8,10 +8,6 @@ Always confirm the deadline and rules on the official settlement site before fil
 
 | Deadline | Settlement | Official site |
 |---|---|---|
-| 2026-11-29 | [Equifax Inquiry Dispute Class Action Settlement (Hines v. Equifax)](https://claimfinder.greyridgesignals.ai/s/equifax-inquiry-dispute) | [official site](https://www.equifaxdisputeclassaction.com/default.aspx) |
-| 2026-11-29 | [Navy Federal Unauthorized Personal Loan Settlement](https://claimfinder.greyridgesignals.ai/s/navy-federal-loan) | [official site](https://www.nfculoansettlement.com/) |
-| 2026-11-30 | [Hire Velocity Data Breach Settlement](https://claimfinder.greyridgesignals.ai/s/ss-hire-velocity-data-breach-settlement) | [official site](https://forms.ksacms.com/efiling/fr/eform/roberts_v_hire_claimform/new?form-version=1) |
-| 2026-11-30 | [Jack's Family Restaurants Data Breach Settlement](https://claimfinder.greyridgesignals.ai/s/ss-jacks-family-restaurants-data-breach-settlement) | [official site](https://jacksdatabreachsettlement.com/form/claim/) |
 | 2026-11-30 | [Texas Retina Associates Data Settlement](https://claimfinder.greyridgesignals.ai/s/tx-retina-data) | [official site](https://www.txretinadatasettlement.com/) |
 | 2026-12-01 | [Amazon Return Policy Settlement](https://claimfinder.greyridgesignals.ai/s/amazon-return-policy) | [official site](https://www.returnsettlement.com/) |
 | 2026-12-01 | [GeoTek Cybersecurity Incident Settlement](https://claimfinder.greyridgesignals.ai/s/ss-geotek-cybersecurity-incident-settlement) | [official site](https://geotekcyberincident.com/form/claim) |
