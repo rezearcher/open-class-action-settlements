@@ -1,6 +1,6 @@
 # Open class action settlements
 
-34 open US class action settlements, soonest claim deadline first. Updated 2026-11-30 by an automated daily job.
+31 open US class action settlements, soonest claim deadline first. Updated 2026-12-01 by an automated daily job.
 
 Browse them at **[ClaimFinder: open settlements by deadline](https://claimfinder.greyridgesignals.ai/settlements)**, or use [`settlements.csv`](settlements.csv) or [`settlements.json`](settlements.json).
 
@@ -8,10 +8,7 @@ Always confirm the deadline and rules on the official settlement site before fil
 
 | Deadline | Settlement | Official site |
 |---|---|---|
-| 2026-11-30 | [Texas Retina Associates Data Settlement](https://claimfinder.greyridgesignals.ai/s/tx-retina-data) | [official site](https://www.txretinadatasettlement.com/) |
 | 2026-12-01 | [Amazon Return Policy Settlement](https://claimfinder.greyridgesignals.ai/s/amazon-return-policy) | [official site](https://www.returnsettlement.com/) |
-| 2026-12-01 | [GeoTek Cybersecurity Incident Settlement](https://claimfinder.greyridgesignals.ai/s/ss-geotek-cybersecurity-incident-settlement) | [official site](https://geotekcyberincident.com/form/claim) |
-| 2026-12-01 | [Steel Warehouse Company Data Breach Settlement](https://claimfinder.greyridgesignals.ai/s/ss-steel-warehouse-company-data-breach-settlement) | [official site](https://steelwarehousedatasettlement.com/form/claim/) |
 | 2026-12-02 | [Inotiv Data Breach Settlement (Doyal v. Inotiv Inc.)](https://claimfinder.greyridgesignals.ai/s/ss-inotiv-data-breach-settlement-doyal-v-inotiv-inc) | [official site](https://inotivdatabreachsettlement.com/form/claim/) |
 | 2026-12-02 | [Institute for Human Resources and Services Data Breach Settlement](https://claimfinder.greyridgesignals.ai/s/ihrs-data-breach) | [official site](https://www.institutehrdatasettlement.com/) |
 | 2026-12-02 | [Safe Fleet Holdings Data Breach Settlement](https://claimfinder.greyridgesignals.ai/s/ss-safe-fleet-holdings-data-breach-settlement) | [official site](https://safefleetdatasettlement.com/form/claim) |
