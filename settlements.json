@@ -1,38 +1,10 @@
 [
  {
-  "name": "Amazon Return Policy Settlement",
-  "deadline": "2026-12-01",
-  "official_url": "https://www.returnsettlement.com/",
-  "details_url": "https://claimfinder.greyridgesignals.ai/s/amazon-return-policy",
-  "source": "Official settlement site"
- },
- {
-  "name": "Inotiv Data Breach Settlement (Doyal v. Inotiv Inc.)",
-  "deadline": "2026-12-02",
-  "official_url": "https://inotivdatabreachsettlement.com/form/claim/",
-  "details_url": "https://claimfinder.greyridgesignals.ai/s/ss-inotiv-data-breach-settlement-doyal-v-inotiv-inc",
-  "source": "SettleSignal"
- },
- {
   "name": "Institute for Human Resources and Services Data Breach Settlement",
   "deadline": "2026-12-02",
   "official_url": "https://www.institutehrdatasettlement.com/",
   "details_url": "https://claimfinder.greyridgesignals.ai/s/ihrs-data-breach",
   "source": "Official settlement site"
- },
- {
-  "name": "Safe Fleet Holdings Data Breach Settlement",
-  "deadline": "2026-12-02",
-  "official_url": "https://safefleetdatasettlement.com/form/claim",
-  "details_url": "https://claimfinder.greyridgesignals.ai/s/ss-safe-fleet-holdings-data-breach-settlement",
-  "source": "SettleSignal"
- },
- {
-  "name": "Seattle Public Schools & Federal Way Public Schools Data Breach Settlement (Carruth Compliance Consulting)",
-  "deadline": "2026-12-02",
-  "official_url": "https://www.carruthsettlement.com/submit-claim",
-  "details_url": "https://claimfinder.greyridgesignals.ai/s/ss-seattle-public-schools-federal-way-public-schools-data-breac-1ee1cc",
-  "source": "SettleSignal"
  },
  {
   "name": "Suffolk County Red-Light Camera Fee Settlement (McGrath v. Suffolk County)",

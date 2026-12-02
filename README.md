@@ -1,6 +1,6 @@
 # Open class action settlements
 
-31 open US class action settlements, soonest claim deadline first. Updated 2026-12-01 by an automated daily job.
+27 open US class action settlements, soonest claim deadline first. Updated 2026-12-02 by an automated daily job.
 
 Browse them at **[ClaimFinder: open settlements by deadline](https://claimfinder.greyridgesignals.ai/settlements)**, or use [`settlements.csv`](settlements.csv) or [`settlements.json`](settlements.json).
 
@@ -8,11 +8,7 @@ Always confirm the deadline and rules on the official settlement site before fil
 
 | Deadline | Settlement | Official site |
 |---|---|---|
-| 2026-12-01 | [Amazon Return Policy Settlement](https://claimfinder.greyridgesignals.ai/s/amazon-return-policy) | [official site](https://www.returnsettlement.com/) |
-| 2026-12-02 | [Inotiv Data Breach Settlement (Doyal v. Inotiv Inc.)](https://claimfinder.greyridgesignals.ai/s/ss-inotiv-data-breach-settlement-doyal-v-inotiv-inc) | [official site](https://inotivdatabreachsettlement.com/form/claim/) |
 | 2026-12-02 | [Institute for Human Resources and Services Data Breach Settlement](https://claimfinder.greyridgesignals.ai/s/ihrs-data-breach) | [official site](https://www.institutehrdatasettlement.com/) |
-| 2026-12-02 | [Safe Fleet Holdings Data Breach Settlement](https://claimfinder.greyridgesignals.ai/s/ss-safe-fleet-holdings-data-breach-settlement) | [official site](https://safefleetdatasettlement.com/form/claim) |
-| 2026-12-02 | [Seattle Public Schools & Federal Way Public Schools Data Breach Settlement (Carruth Compliance Consulting)](https://claimfinder.greyridgesignals.ai/s/ss-seattle-public-schools-federal-way-public-schools-data-breac-1ee1cc) | [official site](https://www.carruthsettlement.com/submit-claim) |
 | 2026-12-08 | [Suffolk County Red-Light Camera Fee Settlement (McGrath v. Suffolk County)](https://claimfinder.greyridgesignals.ai/s/ss-suffolk-county-red-light-camera-fee-settlement-mcgrath-v-suf-640c9a) | [official site](https://forms.suffolkredlightsettlement.com/efiling/fr/eform/mcgrath_v_suffolk_claimform/new?form-version=1&fr-wizard-page=section-1) |
 | 2026-12-09 | [Progressive v. Indegene TCPA Junk Fax Settlement](https://claimfinder.greyridgesignals.ai/s/ss-progressive-v-indegene-tcpa-junk-fax-settlement) | [official site](https://progressiveindegene.claims-administrator.com) |
 | 2026-12-14 | [CAMC Hernia Surgery Settlement](https://claimfinder.greyridgesignals.ai/s/ss-camc-hernia-surgery-settlement) | [official site](https://camcbariatricsettlement.com/) |
