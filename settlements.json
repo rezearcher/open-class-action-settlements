@@ -1,10 +1,24 @@
 [
  {
-  "name": "Institute for Human Resources and Services Data Breach Settlement",
-  "deadline": "2026-12-02",
-  "official_url": "https://www.institutehrdatasettlement.com/",
-  "details_url": "https://claimfinder.greyridgesignals.ai/s/ihrs-data-breach",
-  "source": "Official settlement site"
+  "name": "USC Arcadia Hospital Website Tracking Settlement",
+  "deadline": "2026-12-07",
+  "official_url": "https://uscarcadiahospitalsettlement.com/form/claim",
+  "details_url": "https://claimfinder.greyridgesignals.ai/s/ss-usc-arcadia-hospital-website-tracking-settlement",
+  "source": "SettleSignal"
+ },
+ {
+  "name": "AdaptHealth North Carolina Medical Billing and Collection Letter Settlement",
+  "deadline": "2026-12-08",
+  "official_url": "https://secure.ncadapthealthsettlement.com/",
+  "details_url": "https://claimfinder.greyridgesignals.ai/s/ss-adapthealth-north-carolina-medical-billing-and-collection-le-6228e2",
+  "source": "SettleSignal"
+ },
+ {
+  "name": "Baptist Health Medical Center \u2013 Drew County Data Breach Settlement",
+  "deadline": "2026-12-08",
+  "official_url": "https://bhsettlement.com/form/claim/",
+  "details_url": "https://claimfinder.greyridgesignals.ai/s/ss-baptist-health-medical-center-drew-county-data-breach-settlement",
+  "source": "SettleSignal"
  },
  {
   "name": "Suffolk County Red-Light Camera Fee Settlement (McGrath v. Suffolk County)",
@@ -14,10 +28,31 @@
   "source": "SettleSignal"
  },
  {
+  "name": "Harvard Morgue Anatomical Gift Program Settlement",
+  "deadline": "2026-12-09",
+  "official_url": "https://harvardmorguesettlement.com/form/claim",
+  "details_url": "https://claimfinder.greyridgesignals.ai/s/ss-harvard-morgue-anatomical-gift-program-settlement",
+  "source": "SettleSignal"
+ },
+ {
   "name": "Progressive v. Indegene TCPA Junk Fax Settlement",
   "deadline": "2026-12-09",
   "official_url": "https://progressiveindegene.claims-administrator.com",
   "details_url": "https://claimfinder.greyridgesignals.ai/s/ss-progressive-v-indegene-tcpa-junk-fax-settlement",
+  "source": "SettleSignal"
+ },
+ {
+  "name": "McLean Mortgage Corporation Data Breach Settlement",
+  "deadline": "2026-12-10",
+  "official_url": "https://mcleandatasettlement.com/form/claim",
+  "details_url": "https://claimfinder.greyridgesignals.ai/s/ss-mclean-mortgage-corporation-data-breach-settlement",
+  "source": "SettleSignal"
+ },
+ {
+  "name": "Bank of America Electronic Fund Transfer Denial Settlement",
+  "deadline": "2026-12-11",
+  "official_url": "https://www.eftabankingsettlement.com/submit-claim",
+  "details_url": "https://claimfinder.greyridgesignals.ai/s/ss-bank-of-america-electronic-fund-transfer-denial-settlement",
   "source": "SettleSignal"
  },
  {
@@ -40,6 +75,41 @@
   "official_url": "https://simplilearnprivacysettlement.com/",
   "details_url": "https://claimfinder.greyridgesignals.ai/s/simplilearn-privacy",
   "source": "Settlement administrator"
+ },
+ {
+  "name": "Brandt Equities Data Breach Settlement",
+  "deadline": "2026-12-17",
+  "official_url": "https://brandtequitiessettlement.com/form/claim",
+  "details_url": "https://claimfinder.greyridgesignals.ai/s/ss-brandt-equities-data-breach-settlement",
+  "source": "SettleSignal"
+ },
+ {
+  "name": "Clay County Public Health Center Data Privacy Settlement",
+  "deadline": "2026-12-20",
+  "official_url": "https://ccphcclassaction.com/submit-claim",
+  "details_url": "https://claimfinder.greyridgesignals.ai/s/ss-clay-county-public-health-center-data-privacy-settlement",
+  "source": "SettleSignal"
+ },
+ {
+  "name": "Asure Software Biometric Timeclock Settlement (Illinois)",
+  "deadline": "2026-12-21",
+  "official_url": "https://asurebipasettlement.com/form/claim",
+  "details_url": "https://claimfinder.greyridgesignals.ai/s/ss-asure-software-biometric-timeclock-settlement-illinois",
+  "source": "SettleSignal"
+ },
+ {
+  "name": "Benworth Capital Partners Data Breach Settlement",
+  "deadline": "2026-12-21",
+  "official_url": "https://benworthdatasettlement.com/form/claim/",
+  "details_url": "https://claimfinder.greyridgesignals.ai/s/ss-benworth-capital-partners-data-breach-settlement",
+  "source": "SettleSignal"
+ },
+ {
+  "name": "Educational Computer Systems Data Breach Settlement",
+  "deadline": "2026-12-21",
+  "official_url": "https://www.datasettlementecsi.com/submit-claim",
+  "details_url": "https://claimfinder.greyridgesignals.ai/s/ss-educational-computer-systems-data-breach-settlement",
+  "source": "SettleSignal"
  },
  {
   "name": "Etairos Health Data Breach Settlement",
@@ -70,6 +140,27 @@
   "source": "SettleSignal"
  },
  {
+  "name": "Electronics for Imaging Data Breach Settlement",
+  "deadline": "2026-12-22",
+  "official_url": "https://efidatasettlement.com/form/claim",
+  "details_url": "https://claimfinder.greyridgesignals.ai/s/ss-electronics-for-imaging-data-breach-settlement",
+  "source": "SettleSignal"
+ },
+ {
+  "name": "Nevro Corp Data Breach Settlement",
+  "deadline": "2026-12-22",
+  "official_url": "https://nevrocorpdataincidentsettlement.com/form/claim",
+  "details_url": "https://claimfinder.greyridgesignals.ai/s/ss-nevro-corp-data-breach-settlement",
+  "source": "SettleSignal"
+ },
+ {
+  "name": "Six Flags Online Ticket Processing Fee Settlement (California)",
+  "deadline": "2026-12-22",
+  "official_url": "https://www.knottsgreatamericasettlement.com/submit-claim",
+  "details_url": "https://claimfinder.greyridgesignals.ai/s/ss-six-flags-online-ticket-processing-fee-settlement-california",
+  "source": "SettleSignal"
+ },
+ {
   "name": "TRC Staffing Services Data Breach Settlement",
   "deadline": "2026-12-22",
   "official_url": "https://forms.ksacms.com/efiling/fr/eform/trc_staffing_services_claimform/new?form-version=1",
@@ -81,6 +172,27 @@
   "deadline": "2026-12-23",
   "official_url": "https://www.jbssettlement.com/Login",
   "details_url": "https://claimfinder.greyridgesignals.ai/s/ss-jefferson-blount-st-clair-mental-health-authority-data-breac-459b1f",
+  "source": "SettleSignal"
+ },
+ {
+  "name": "CBIZ Benefits & Insurance Services Data Breach Settlement",
+  "deadline": "2026-12-24",
+  "official_url": "https://cbizdatabreachsettlement.com/form/claim",
+  "details_url": "https://claimfinder.greyridgesignals.ai/s/ss-cbiz-benefits-insurance-services-data-breach-settlement",
+  "source": "SettleSignal"
+ },
+ {
+  "name": "Coast Dental Services Unwanted Texts Settlement",
+  "deadline": "2026-12-24",
+  "official_url": "https://chavianocoastdentalservices.claims-administrator.com",
+  "details_url": "https://claimfinder.greyridgesignals.ai/s/ss-coast-dental-services-unwanted-texts-settlement",
+  "source": "SettleSignal"
+ },
+ {
+  "name": "Arizona Labor Force Data Breach Settlement",
+  "deadline": "2026-12-28",
+  "official_url": "https://azlaborforcesettlement.com/form/claim",
+  "details_url": "https://claimfinder.greyridgesignals.ai/s/ss-arizona-labor-force-data-breach-settlement",
   "source": "SettleSignal"
  },
  {
@@ -98,11 +210,39 @@
   "source": "Settlement administrator"
  },
  {
+  "name": "Grayback Forestry Data Breach Settlement",
+  "deadline": "2026-12-28",
+  "official_url": "https://graybackforestrydatasettlement.com/form/claim",
+  "details_url": "https://claimfinder.greyridgesignals.ai/s/ss-grayback-forestry-data-breach-settlement",
+  "source": "SettleSignal"
+ },
+ {
+  "name": "Hyundai Sonata Plug-In Hybrid Battery Repair Delay Settlement",
+  "deadline": "2026-12-28",
+  "official_url": "https://www.hvbatteryrepairsettlement.com/submit-claim",
+  "details_url": "https://claimfinder.greyridgesignals.ai/s/ss-hyundai-sonata-plug-in-hybrid-battery-repair-delay-settlement",
+  "source": "SettleSignal"
+ },
+ {
+  "name": "Mixbook Deceptive Discount Pricing Settlement",
+  "deadline": "2026-12-28",
+  "official_url": "https://www.mbpricingsettlement.com/submit-claim",
+  "details_url": "https://claimfinder.greyridgesignals.ai/s/ss-mixbook-deceptive-discount-pricing-settlement",
+  "source": "SettleSignal"
+ },
+ {
   "name": "Park Dental Data Security Settlement",
   "deadline": "2026-12-28",
   "official_url": "https://www.parkdentaldatasecuritysettlement.com/",
   "details_url": "https://claimfinder.greyridgesignals.ai/s/park-dental-data",
   "source": "Settlement administrator"
+ },
+ {
+  "name": "Sherr Puttmann Akins Lamb Data Breach Settlement",
+  "deadline": "2026-12-28",
+  "official_url": "https://www.spaldataincident.com/form/claim",
+  "details_url": "https://claimfinder.greyridgesignals.ai/s/ss-sherr-puttmann-akins-lamb-data-breach-settlement",
+  "source": "SettleSignal"
  },
  {
   "name": "GoodRx Holdings Privacy Settlement",
@@ -112,11 +252,46 @@
   "source": "Official settlement site"
  },
  {
+  "name": "Sirva Relocation Data Breach Settlement",
+  "deadline": "2026-12-29",
+  "official_url": "https://sirvadatasettlement.com/form/claim",
+  "details_url": "https://claimfinder.greyridgesignals.ai/s/ss-sirva-relocation-data-breach-settlement",
+  "source": "SettleSignal"
+ },
+ {
+  "name": "Bauer Built Data Breach Settlement",
+  "deadline": "2026-12-31",
+  "official_url": "https://bauersecurityincident.com/form/claim",
+  "details_url": "https://claimfinder.greyridgesignals.ai/s/ss-bauer-built-data-breach-settlement",
+  "source": "SettleSignal"
+ },
+ {
+  "name": "HealthPort Datavant Pennsylvania Medical Records Fee Settlement",
+  "deadline": "2026-12-31",
+  "official_url": "https://www.healthportpitsettlementpa.com/page/preclaim",
+  "details_url": "https://claimfinder.greyridgesignals.ai/s/ss-healthport-datavant-pennsylvania-medical-records-fee-settlement",
+  "source": "SettleSignal"
+ },
+ {
   "name": "John Deere Repair Services Antitrust Settlement",
   "deadline": "2026-12-31",
   "official_url": "https://www.deererepairsettlement.com/",
   "details_url": "https://claimfinder.greyridgesignals.ai/s/deere-repair-antitrust",
   "source": "Official settlement site"
+ },
+ {
+  "name": "Riverside Resort & Casino Data Breach Settlement",
+  "deadline": "2027-01-04",
+  "official_url": "https://riversidedatasettlement.com/form/claim",
+  "details_url": "https://claimfinder.greyridgesignals.ai/s/ss-riverside-resort-casino-data-breach-settlement",
+  "source": "SettleSignal"
+ },
+ {
+  "name": "SeatGeek Nevada Ticket Fees Settlement",
+  "deadline": "2027-01-05",
+  "official_url": "https://seatgeekticketfeessettlement.com/form/claim/",
+  "details_url": "https://claimfinder.greyridgesignals.ai/s/ss-seatgeek-nevada-ticket-fees-settlement",
+  "source": "SettleSignal"
  },
  {
   "name": "ARCare Data Settlement",
@@ -126,10 +301,164 @@
   "source": "Settlement administrator"
  },
  {
+  "name": "Red Coats Data Breach Settlement",
+  "deadline": "2027-01-07",
+  "official_url": "https://redcoatssettlement.com/form/claim",
+  "details_url": "https://claimfinder.greyridgesignals.ai/s/ss-red-coats-data-breach-settlement",
+  "source": "SettleSignal"
+ },
+ {
+  "name": "ExpressVPN Automatic Renewal Settlement (California)",
+  "deadline": "2027-01-12",
+  "official_url": "https://www.marinvpnsettlement.com/claim",
+  "details_url": "https://claimfinder.greyridgesignals.ai/s/ss-expressvpn-automatic-renewal-settlement-california",
+  "source": "SettleSignal"
+ },
+ {
+  "name": "New York School of Interior Design Data Breach Settlement",
+  "deadline": "2027-01-12",
+  "official_url": "https://nysiddatasettlement.com/form/claim",
+  "details_url": "https://claimfinder.greyridgesignals.ai/s/ss-new-york-school-of-interior-design-data-breach-settlement",
+  "source": "SettleSignal"
+ },
+ {
+  "name": "Lowe Engineers Data Breach Settlement",
+  "deadline": "2027-01-13",
+  "official_url": "https://lowedataincident.com/form/claim",
+  "details_url": "https://claimfinder.greyridgesignals.ai/s/ss-lowe-engineers-data-breach-settlement",
+  "source": "SettleSignal"
+ },
+ {
+  "name": "Renkim Corporation Data Breach Settlement",
+  "deadline": "2027-01-13",
+  "official_url": "https://renkimdatasettlement.com/form/claim",
+  "details_url": "https://claimfinder.greyridgesignals.ai/s/ss-renkim-corporation-data-breach-settlement",
+  "source": "SettleSignal"
+ },
+ {
+  "name": "Woodloch Pines Data Breach Settlement",
+  "deadline": "2027-01-13",
+  "official_url": "https://woodlochsettlement.com/form/claim",
+  "details_url": "https://claimfinder.greyridgesignals.ai/s/ss-woodloch-pines-data-breach-settlement",
+  "source": "SettleSignal"
+ },
+ {
+  "name": "Blue Ridge Rural Water Company Data Breach Settlement",
+  "deadline": "2027-01-14",
+  "official_url": "https://blueridgedatasettlement.com/form/claim/",
+  "details_url": "https://claimfinder.greyridgesignals.ai/s/ss-blue-ridge-rural-water-company-data-breach-settlement",
+  "source": "SettleSignal"
+ },
+ {
+  "name": "Case Foods Data Breach Settlement",
+  "deadline": "2027-01-17",
+  "official_url": "https://cfisettlement.com/form/claim",
+  "details_url": "https://claimfinder.greyridgesignals.ai/s/ss-case-foods-data-breach-settlement",
+  "source": "SettleSignal"
+ },
+ {
+  "name": "Mid Michigan Medical Billing Service Data Breach Settlement",
+  "deadline": "2027-01-18",
+  "official_url": "https://midmichiganmedicaldatasettlement.com/form/claim",
+  "details_url": "https://claimfinder.greyridgesignals.ai/s/ss-mid-michigan-medical-billing-service-data-breach-settlement",
+  "source": "SettleSignal"
+ },
+ {
+  "name": "Vida Y Salud-Health Systems Data Breach Settlement",
+  "deadline": "2027-01-18",
+  "official_url": "https://vsidatasettlement.com/form/claim/",
+  "details_url": "https://claimfinder.greyridgesignals.ai/s/ss-vida-y-salud-health-systems-data-breach-settlement",
+  "source": "SettleSignal"
+ },
+ {
+  "name": "Medstreaming Data Breach Settlement",
+  "deadline": "2027-01-19",
+  "official_url": "https://www.claimsettlementportal.com/picis",
+  "details_url": "https://claimfinder.greyridgesignals.ai/s/ss-medstreaming-data-breach-settlement",
+  "source": "SettleSignal"
+ },
+ {
   "name": "Travis County PIP Settlement (Progressive County Mutual, Texas)",
   "deadline": "2027-01-19",
   "official_url": "https://veritaconnect.com/traviscountypipsettlement/",
   "details_url": "https://claimfinder.greyridgesignals.ai/s/ss-travis-county-pip-settlement-progressive-county-mutual-texas",
+  "source": "SettleSignal"
+ },
+ {
+  "name": "MarBrisa Carlsbad Hotel Hidden Fees Settlement (California)",
+  "deadline": "2027-01-21",
+  "official_url": "https://marbrisasettlement.com/payment-election",
+  "details_url": "https://claimfinder.greyridgesignals.ai/s/ss-marbrisa-carlsbad-hotel-hidden-fees-settlement-california",
+  "source": "SettleSignal"
+ },
+ {
+  "name": "7Tabz Product Settlement",
+  "deadline": "2027-01-22",
+  "official_url": "https://www.claimsettlementportal.com/7tabzretail/",
+  "details_url": "https://claimfinder.greyridgesignals.ai/s/ss-7tabz-product-settlement",
+  "source": "SettleSignal"
+ },
+ {
+  "name": "Warner Music Group Data Breach Settlement",
+  "deadline": "2027-01-22",
+  "official_url": "https://wmgdatasettlement.pnclassaction.com",
+  "details_url": "https://claimfinder.greyridgesignals.ai/s/ss-warner-music-group-data-breach-settlement",
+  "source": "SettleSignal"
+ },
+ {
+  "name": "Cornwell Quality Tools Data Breach Settlement",
+  "deadline": "2027-01-25",
+  "official_url": "https://cqtcybersettlement.com/form/claim",
+  "details_url": "https://claimfinder.greyridgesignals.ai/s/ss-cornwell-quality-tools-data-breach-settlement",
+  "source": "SettleSignal"
+ },
+ {
+  "name": "Dental Intelligence LocalMed Portal Privacy Settlement",
+  "deadline": "2027-01-25",
+  "official_url": "https://disettlement.com/form/claim",
+  "details_url": "https://claimfinder.greyridgesignals.ai/s/ss-dental-intelligence-localmed-portal-privacy-settlement",
+  "source": "SettleSignal"
+ },
+ {
+  "name": "Gateway Community Services Data Breach Settlement",
+  "deadline": "2027-01-25",
+  "official_url": "https://gatewaydataincidentsettlement.com/form/claim",
+  "details_url": "https://claimfinder.greyridgesignals.ai/s/ss-gateway-community-services-data-breach-settlement",
+  "source": "SettleSignal"
+ },
+ {
+  "name": "Pediatric Otolaryngology Head & Neck Surgery Associates Data Breach Settlement",
+  "deadline": "2027-01-27",
+  "official_url": "https://pohnssettlement.com/form/claim",
+  "details_url": "https://claimfinder.greyridgesignals.ai/s/ss-pediatric-otolaryngology-head-neck-surgery-associates-data-b-92e700",
+  "source": "SettleSignal"
+ },
+ {
+  "name": "Lakeside Pediatric Data Breach Settlement",
+  "deadline": "2027-01-28",
+  "official_url": "https://lakesidesettlement.com/form/claim",
+  "details_url": "https://claimfinder.greyridgesignals.ai/s/ss-lakeside-pediatric-data-breach-settlement",
+  "source": "SettleSignal"
+ },
+ {
+  "name": "Allstate Arizona Depreciation Settlement",
+  "deadline": "2027-01-29",
+  "official_url": "https://www.hernandezdepreciationsettlement.com/submit-claim",
+  "details_url": "https://claimfinder.greyridgesignals.ai/s/ss-allstate-arizona-depreciation-settlement",
+  "source": "SettleSignal"
+ },
+ {
+  "name": "DotHouse Health Data Breach Settlement",
+  "deadline": "2027-01-29",
+  "official_url": "https://dothousedatasettlement.com/form/claim",
+  "details_url": "https://claimfinder.greyridgesignals.ai/s/ss-dothouse-health-data-breach-settlement",
+  "source": "SettleSignal"
+ },
+ {
+  "name": "Yuma Regional Medical Center Data Breach Settlement",
+  "deadline": "2027-02-01",
+  "official_url": "https://yumasettlement.pnclassaction.com/",
+  "details_url": "https://claimfinder.greyridgesignals.ai/s/ss-yuma-regional-medical-center-data-breach-settlement",
   "source": "SettleSignal"
  },
  {
@@ -140,6 +469,34 @@
   "source": "Settlement administrator"
  },
  {
+  "name": "Bigelow Tea Made in USA Settlement (California)",
+  "deadline": "2027-02-08",
+  "official_url": "https://www.teaclassaction.com/claim",
+  "details_url": "https://claimfinder.greyridgesignals.ai/s/ss-bigelow-tea-made-in-usa-settlement-california",
+  "source": "SettleSignal"
+ },
+ {
+  "name": "NCAA Tennis Prize Money Settlement",
+  "deadline": "2027-02-08",
+  "official_url": "https://www.claimsettlementportal.com/ncaaclaim",
+  "details_url": "https://claimfinder.greyridgesignals.ai/s/ss-ncaa-tennis-prize-money-settlement",
+  "source": "SettleSignal"
+ },
+ {
+  "name": "Philly Pops Canceled Concerts Settlement",
+  "deadline": "2027-02-09",
+  "official_url": "https://www.phillypopsclassaction.com/claimform.aspx",
+  "details_url": "https://claimfinder.greyridgesignals.ai/s/ss-philly-pops-canceled-concerts-settlement",
+  "source": "SettleSignal"
+ },
+ {
+  "name": "Coffee Bean & Tea Leaf Data Breach Settlement",
+  "deadline": "2027-02-10",
+  "official_url": "https://internationalcoffeesettlement.com/form/claim",
+  "details_url": "https://claimfinder.greyridgesignals.ai/s/ss-coffee-bean-tea-leaf-data-breach-settlement",
+  "source": "SettleSignal"
+ },
+ {
   "name": "Non-Bank ATM Surcharge Settlement",
   "deadline": "2027-02-10",
   "official_url": "https://www.nonbankatmsurchargesettlement.com/",
@@ -147,11 +504,32 @@
   "source": "Official settlement site"
  },
  {
+  "name": "Adams Toyota ResistAll/EnviroGuard Add-On Settlement",
+  "deadline": "2027-02-11",
+  "official_url": "https://adamsautosettlement.com/form/claim/",
+  "details_url": "https://claimfinder.greyridgesignals.ai/s/ss-adams-toyota-resistallenviroguard-add-on-settlement",
+  "source": "SettleSignal"
+ },
+ {
   "name": "Vanilla Gift Card Restitution Settlement",
   "deadline": "2027-02-19",
   "official_url": "https://cagiftcardsettlement.com/",
   "details_url": "https://claimfinder.greyridgesignals.ai/s/vanilla-gift-card",
   "source": "Settlement administrator"
+ },
+ {
+  "name": "Los Angeles County Men's Central Jail Mass Search Settlement",
+  "deadline": "2027-03-02",
+  "official_url": "https://lacountymcjmasssearchsettlement.com/form/claim/",
+  "details_url": "https://claimfinder.greyridgesignals.ai/s/ss-los-angeles-county-mens-central-jail-mass-search-settlement",
+  "source": "SettleSignal"
+ },
+ {
+  "name": "Tenet Healthcare Tracking Pixel Privacy Settlement",
+  "deadline": "2027-03-15",
+  "official_url": "https://tenetpixelsettlement.com/form/claim",
+  "details_url": "https://claimfinder.greyridgesignals.ai/s/ss-tenet-healthcare-tracking-pixel-privacy-settlement",
+  "source": "SettleSignal"
  },
  {
   "name": "Kia Hyundai settlement offers cash and security upgrades to owners",
