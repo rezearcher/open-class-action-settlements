@@ -1,6 +1,6 @@
 # Open class action settlements
 
-124 open US class action settlements, soonest claim deadline first. Updated 2026-12-07 by an automated daily job.
+121 open US class action settlements, soonest claim deadline first. Updated 2026-12-08 by an automated daily job.
 
 Browse them at **[ClaimFinder: open settlements by deadline](https://claimfinder.greyridgesignals.ai/settlements)**, or use [`settlements.csv`](settlements.csv) or [`settlements.json`](settlements.json).
 
@@ -8,9 +8,6 @@ Always confirm the deadline and rules on the official settlement site before fil
 
 | Deadline | Settlement | Official site |
 |---|---|---|
-| 2026-12-08 | [AdaptHealth North Carolina Medical Billing and Collection Letter Settlement](https://claimfinder.greyridgesignals.ai/s/ss-adapthealth-north-carolina-medical-billing-and-collection-le-6228e2) | [official site](https://secure.ncadapthealthsettlement.com/) |
-| 2026-12-08 | [Baptist Health Medical Center – Drew County Data Breach Settlement](https://claimfinder.greyridgesignals.ai/s/ss-baptist-health-medical-center-drew-county-data-breach-settlement) | [official site](https://bhsettlement.com/form/claim/) |
-| 2026-12-08 | [Suffolk County Red-Light Camera Fee Settlement (McGrath v. Suffolk County)](https://claimfinder.greyridgesignals.ai/s/ss-suffolk-county-red-light-camera-fee-settlement-mcgrath-v-suf-640c9a) | [official site](https://forms.suffolkredlightsettlement.com/efiling/fr/eform/mcgrath_v_suffolk_claimform/new?form-version=1&fr-wizard-page=section-1) |
 | 2026-12-09 | [Harvard Morgue Anatomical Gift Program Settlement](https://claimfinder.greyridgesignals.ai/s/ss-harvard-morgue-anatomical-gift-program-settlement) | [official site](https://harvardmorguesettlement.com/form/claim) |
 | 2026-12-09 | [National Bath Systems Bath Fitter Data Breach Settlement](https://claimfinder.greyridgesignals.ai/s/ss-national-bath-systems-bath-fitter-data-breach-settlement) | [official site](https://nbssettlement.com/) |
 | 2026-12-09 | [Progressive v. Indegene TCPA Junk Fax Settlement](https://claimfinder.greyridgesignals.ai/s/ss-progressive-v-indegene-tcpa-junk-fax-settlement) | [official site](https://progressiveindegene.claims-administrator.com) |
