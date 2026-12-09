@@ -1,6 +1,6 @@
 # Open class action settlements
 
-121 open US class action settlements, soonest claim deadline first. Updated 2026-12-08 by an automated daily job.
+118 open US class action settlements, soonest claim deadline first. Updated 2026-12-09 by an automated daily job.
 
 Browse them at **[ClaimFinder: open settlements by deadline](https://claimfinder.greyridgesignals.ai/settlements)**, or use [`settlements.csv`](settlements.csv) or [`settlements.json`](settlements.json).
 
@@ -8,9 +8,6 @@ Always confirm the deadline and rules on the official settlement site before fil
 
 | Deadline | Settlement | Official site |
 |---|---|---|
-| 2026-12-09 | [Harvard Morgue Anatomical Gift Program Settlement](https://claimfinder.greyridgesignals.ai/s/ss-harvard-morgue-anatomical-gift-program-settlement) | [official site](https://harvardmorguesettlement.com/form/claim) |
-| 2026-12-09 | [National Bath Systems Bath Fitter Data Breach Settlement](https://claimfinder.greyridgesignals.ai/s/ss-national-bath-systems-bath-fitter-data-breach-settlement) | [official site](https://nbssettlement.com/) |
-| 2026-12-09 | [Progressive v. Indegene TCPA Junk Fax Settlement](https://claimfinder.greyridgesignals.ai/s/ss-progressive-v-indegene-tcpa-junk-fax-settlement) | [official site](https://progressiveindegene.claims-administrator.com) |
 | 2026-12-10 | [McLean Mortgage Corporation Data Breach Settlement](https://claimfinder.greyridgesignals.ai/s/ss-mclean-mortgage-corporation-data-breach-settlement) | [official site](https://mcleandatasettlement.com/form/claim) |
 | 2026-12-11 | [Bank of America Electronic Fund Transfer Denial Settlement](https://claimfinder.greyridgesignals.ai/s/ss-bank-of-america-electronic-fund-transfer-denial-settlement) | [official site](https://www.eftabankingsettlement.com/submit-claim) |
 | 2026-12-14 | [CAMC Hernia Surgery Settlement](https://claimfinder.greyridgesignals.ai/s/ss-camc-hernia-surgery-settlement) | [official site](https://camcbariatricsettlement.com/) |
