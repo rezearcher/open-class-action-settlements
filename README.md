@@ -1,6 +1,6 @@
 # Open class action settlements
 
-116 open US class action settlements, soonest claim deadline first. Updated 2026-12-11 by an automated daily job.
+119 open US class action settlements, soonest claim deadline first. Updated 2026-12-12 by an automated daily job.
 
 Browse them at **[ClaimFinder: open settlements by deadline](https://claimfinder.greyridgesignals.ai/settlements)**, or use [`settlements.csv`](settlements.csv) or [`settlements.json`](settlements.json).
 
@@ -96,7 +96,9 @@ Always confirm the deadline and rules on the official settlement site before fil
 | 2027-01-28 | [Lakeside Pediatric Data Breach Settlement](https://claimfinder.greyridgesignals.ai/s/ss-lakeside-pediatric-data-breach-settlement) | [official site](https://lakesidesettlement.com/form/claim) |
 | 2027-01-29 | [Allstate Arizona Depreciation Settlement](https://claimfinder.greyridgesignals.ai/s/ss-allstate-arizona-depreciation-settlement) | [official site](https://www.hernandezdepreciationsettlement.com/submit-claim) |
 | 2027-01-29 | [DotHouse Health Data Breach Settlement](https://claimfinder.greyridgesignals.ai/s/ss-dothouse-health-data-breach-settlement) | [official site](https://dothousedatasettlement.com/form/claim) |
+| 2027-02-01 | [Bigfork Valley Hospital Data Breach Settlement (Schaefer v. Bigfork)](https://claimfinder.greyridgesignals.ai/s/ss-bigfork-valley-hospital-data-breach-settlement-schaefer-v-bigfork) | [official site](https://bigforkvalleydatasettlement.com/form/claim/) |
 | 2027-02-01 | [Johnson Controls Data Breach Settlement](https://claimfinder.greyridgesignals.ai/s/ss-johnson-controls-data-breach-settlement) | [official site](https://forms.ksacms.com/efiling/fr/eform/johnsoncontrolsincidentadministration_claimform/new?form-version=1) |
+| 2027-02-01 | [Spokeo Name Search Teaser Profile Settlement (Kellman v. Spokeo)](https://claimfinder.greyridgesignals.ai/s/ss-spokeo-name-search-teaser-profile-settlement-kellman-v-spokeo) | [official site](https://www.namesearchclassaction.com/form/claim) |
 | 2027-02-01 | [Yuma Regional Medical Center Data Breach Settlement](https://claimfinder.greyridgesignals.ai/s/ss-yuma-regional-medical-center-data-breach-settlement) | [official site](https://yumasettlement.pnclassaction.com/) |
 | 2027-02-03 | [Quatrro Business Support Services Data Breach Settlement](https://claimfinder.greyridgesignals.ai/s/ss-quatrro-business-support-services-data-breach-settlement) | [official site](https://quatrrodatasettlement.com/form/claim) |
 | 2027-02-04 | [Gunton Corporation TCPA Calls Settlement](https://claimfinder.greyridgesignals.ai/s/ss-gunton-corporation-tcpa-calls-settlement) | [official site](https://forms.ksacms.com/efiling/fr/tform/newell_v_guntoncorporation_claimform/new?form-version=1) |
@@ -109,6 +111,7 @@ Always confirm the deadline and rules on the official settlement site before fil
 | 2027-02-11 | [Adams Toyota ResistAll/EnviroGuard Add-On Settlement](https://claimfinder.greyridgesignals.ai/s/ss-adams-toyota-resistallenviroguard-add-on-settlement) | [official site](https://adamsautosettlement.com/form/claim/) |
 | 2027-02-11 | [Covenant Health Data Breach Settlement](https://claimfinder.greyridgesignals.ai/s/ss-covenant-health-data-breach-settlement) | [official site](https://forms.ksacms.com/efiling/fr/tform/covenanthealth_claimform/new?form-version=1) |
 | 2027-02-16 | [BuyAlerts Unwanted Text Messages Settlement](https://claimfinder.greyridgesignals.ai/s/ss-buyalerts-unwanted-text-messages-settlement) | [official site](https://forms.ksacms.com/efiling/fr/eform/buyalertstcpasettlement_claimform/new?form-version=1) |
+| 2027-02-16 | [Heritage Holdings L.P. Data Breach Settlement (Hellwege v. Heritage Holdings)](https://claimfinder.greyridgesignals.ai/s/ss-heritage-holdings-lp-data-breach-settlement-hellwege-v-herit-ab8cb2) | [official site](https://hhdatasettlement.com/form/claim) |
 | 2027-02-19 | [Vanilla Gift Card Restitution Settlement](https://claimfinder.greyridgesignals.ai/s/vanilla-gift-card) | [official site](https://cagiftcardsettlement.com/) |
 | 2027-02-22 | [Lane County Tax Foreclosure Surplus Settlement](https://claimfinder.greyridgesignals.ai/s/ss-lane-county-tax-foreclosure-surplus-settlement) | [official site](https://forms.lanetaxforeclosuresettlement.com/efiling/fr/eform/lynchvlane_claimform/new?form-version=1) |
 | 2027-02-26 | [Shellpoint Mortgage Servicing Insurance Interest Settlement (Louisiana)](https://claimfinder.greyridgesignals.ai/s/ss-shellpoint-mortgage-servicing-insurance-interest-settlement-louisiana) | [official site](https://forms.ksacms.com/efiling/fr/eform/vaughn_v_gmfsllcandnewrez_claimform/new?form-version=1) |

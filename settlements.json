@@ -616,10 +616,24 @@
   "source": "SettleSignal"
  },
  {
+  "name": "Bigfork Valley Hospital Data Breach Settlement (Schaefer v. Bigfork)",
+  "deadline": "2027-02-01",
+  "official_url": "https://bigforkvalleydatasettlement.com/form/claim/",
+  "details_url": "https://claimfinder.greyridgesignals.ai/s/ss-bigfork-valley-hospital-data-breach-settlement-schaefer-v-bigfork",
+  "source": "SettleSignal"
+ },
+ {
   "name": "Johnson Controls Data Breach Settlement",
   "deadline": "2027-02-01",
   "official_url": "https://forms.ksacms.com/efiling/fr/eform/johnsoncontrolsincidentadministration_claimform/new?form-version=1",
   "details_url": "https://claimfinder.greyridgesignals.ai/s/ss-johnson-controls-data-breach-settlement",
+  "source": "SettleSignal"
+ },
+ {
+  "name": "Spokeo Name Search Teaser Profile Settlement (Kellman v. Spokeo)",
+  "deadline": "2027-02-01",
+  "official_url": "https://www.namesearchclassaction.com/form/claim",
+  "details_url": "https://claimfinder.greyridgesignals.ai/s/ss-spokeo-name-search-teaser-profile-settlement-kellman-v-spokeo",
   "source": "SettleSignal"
  },
  {
@@ -704,6 +718,13 @@
   "deadline": "2027-02-16",
   "official_url": "https://forms.ksacms.com/efiling/fr/eform/buyalertstcpasettlement_claimform/new?form-version=1",
   "details_url": "https://claimfinder.greyridgesignals.ai/s/ss-buyalerts-unwanted-text-messages-settlement",
+  "source": "SettleSignal"
+ },
+ {
+  "name": "Heritage Holdings L.P. Data Breach Settlement (Hellwege v. Heritage Holdings)",
+  "deadline": "2027-02-16",
+  "official_url": "https://hhdatasettlement.com/form/claim",
+  "details_url": "https://claimfinder.greyridgesignals.ai/s/ss-heritage-holdings-lp-data-breach-settlement-hellwege-v-herit-ab8cb2",
   "source": "SettleSignal"
  },
  {
