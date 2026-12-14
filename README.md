@@ -1,6 +1,6 @@
 # Open class action settlements
 
-119 open US class action settlements, soonest claim deadline first. Updated 2026-12-13 by an automated daily job.
+116 open US class action settlements, soonest claim deadline first. Updated 2026-12-14 by an automated daily job.
 
 Browse them at **[ClaimFinder: open settlements by deadline](https://claimfinder.greyridgesignals.ai/settlements)**, or use [`settlements.csv`](settlements.csv) or [`settlements.json`](settlements.json).
 
@@ -8,9 +8,6 @@ Always confirm the deadline and rules on the official settlement site before fil
 
 | Deadline | Settlement | Official site |
 |---|---|---|
-| 2026-12-14 | [CAMC Hernia Surgery Settlement](https://claimfinder.greyridgesignals.ai/s/ss-camc-hernia-surgery-settlement) | [official site](https://camcbariatricsettlement.com/) |
-| 2026-12-14 | [State Farm Washington UMPD Diminished Value Settlement](https://claimfinder.greyridgesignals.ai/s/ss-state-farm-washington-umpd-diminished-value-settlement) | [official site](https://forms.ksacms.com/efiling/fr/eform/WashingtonUMPDsettlement_claimform/new?form-version=1) |
-| 2026-12-14 | [Thinkware Dashcam Class Action Settlement (Ratzak v. Thinkware Systems USA)](https://claimfinder.greyridgesignals.ai/s/ss-thinkware-dashcam-class-action-settlement-ratzak-v-thinkware-bdb515) | [official site](https://twcamerasettlement.pnclassaction.com/) |
 | 2026-12-15 | [Al Piemonte Nissan TCPA Settlement](https://claimfinder.greyridgesignals.ai/s/ss-al-piemonte-nissan-tcpa-settlement) | [official site](https://apntcpasettlement.com/form/claim) |
 | 2026-12-15 | [Kimco Staffing Services Data Breach Settlement](https://claimfinder.greyridgesignals.ai/s/ss-kimco-staffing-services-data-breach-settlement) | [official site](https://forms.ksacms.com/efiling/fr/eform/kimcodatasettlement_claimform/new?form-version=1&fr-wizard-page=section-1) |
 | 2026-12-15 | [Simplilearn Privacy Settlement](https://claimfinder.greyridgesignals.ai/s/simplilearn-privacy) | [official site](https://simplilearnprivacysettlement.com/) |
