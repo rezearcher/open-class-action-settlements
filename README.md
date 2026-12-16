@@ -1,6 +1,6 @@
 # Open class action settlements
 
-114 open US class action settlements, soonest claim deadline first. Updated 2026-12-15 by an automated daily job.
+113 open US class action settlements, soonest claim deadline first. Updated 2026-12-16 by an automated daily job.
 
 Browse them at **[ClaimFinder: open settlements by deadline](https://claimfinder.greyridgesignals.ai/settlements)**, or use [`settlements.csv`](settlements.csv) or [`settlements.json`](settlements.json).
 
@@ -8,7 +8,6 @@ Always confirm the deadline and rules on the official settlement site before fil
 
 | Deadline | Settlement | Official site |
 |---|---|---|
-| 2026-12-15 | [Simplilearn Privacy Settlement](https://claimfinder.greyridgesignals.ai/s/simplilearn-privacy) | [official site](https://simplilearnprivacysettlement.com/) |
 | 2026-12-17 | [Brandt Equities Data Breach Settlement](https://claimfinder.greyridgesignals.ai/s/ss-brandt-equities-data-breach-settlement) | [official site](https://brandtequitiessettlement.com/form/claim) |
 | 2026-12-20 | [Clay County Public Health Center Data Privacy Settlement](https://claimfinder.greyridgesignals.ai/s/ss-clay-county-public-health-center-data-privacy-settlement) | [official site](https://ccphcclassaction.com/submit-claim) |
 | 2026-12-21 | [American Renal Management Data Breach Settlement](https://claimfinder.greyridgesignals.ai/s/ss-american-renal-management-data-breach-settlement) | [official site](https://forms.ksacms.com/efiling/fr/eform/american_renal_management_claimform/new?form-version=1) |
