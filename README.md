@@ -1,6 +1,6 @@
 # Open class action settlements
 
-112 open US class action settlements, soonest claim deadline first. Updated 2026-12-17 by an automated daily job.
+113 open US class action settlements, soonest claim deadline first. Updated 2026-12-18 by an automated daily job.
 
 Browse them at **[ClaimFinder: open settlements by deadline](https://claimfinder.greyridgesignals.ai/settlements)**, or use [`settlements.csv`](settlements.csv) or [`settlements.json`](settlements.json).
 
@@ -111,6 +111,7 @@ Always confirm the deadline and rules on the official settlement site before fil
 | 2027-03-02 | [Los Angeles County Men's Central Jail Mass Search Settlement](https://claimfinder.greyridgesignals.ai/s/ss-los-angeles-county-mens-central-jail-mass-search-settlement) | [official site](https://lacountymcjmasssearchsettlement.com/form/claim/) |
 | 2027-03-12 | [Colibri Group Video Privacy Settlement](https://claimfinder.greyridgesignals.ai/s/ss-colibri-group-video-privacy-settlement) | [official site](https://cgvppaclassactionsettlement.com/form/claim) |
 | 2027-03-15 | [Tenet Healthcare Tracking Pixel Privacy Settlement](https://claimfinder.greyridgesignals.ai/s/ss-tenet-healthcare-tracking-pixel-privacy-settlement) | [official site](https://tenetpixelsettlement.com/form/claim) |
+| 2027-03-17 | [accessiBe](https://claimfinder.greyridgesignals.ai/s/ftc-accessibe-settlement) | [official site](https://www.accessiberefund.com/claims) |
 | 2027-03-31 | [Kia Hyundai settlement offers cash and security upgrades to owners](https://claimfinder.greyridgesignals.ai/s/ss-kia-hyundai-settlement-offers-cash-and-security-upgrades-to-owners) | [official site](https://www.hkmultistateimmobilizersettlement.com/submit-claim) |
 | 2027-04-08 | [Hyundai and Kia Airbag Control Unit Settlement (ZF-TRW)](https://claimfinder.greyridgesignals.ai/s/hyundai-kia-airbag-ecu) | [official site](https://www.acusettlement.com/hyundaikia) |
 | 2027-05-03 | [Natera Genetic Screening Test Billing Settlement](https://claimfinder.greyridgesignals.ai/s/ss-natera-genetic-screening-test-billing-settlement) | [official site](https://forms.ksacms.com/efiling/fr/eform/calcaterra_v_natera_claimform/new?form-version=1) |
