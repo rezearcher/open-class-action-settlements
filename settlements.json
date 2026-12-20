@@ -1,12 +1,5 @@
 [
  {
-  "name": "Clay County Public Health Center Data Privacy Settlement",
-  "deadline": "2026-12-20",
-  "official_url": "https://ccphcclassaction.com/submit-claim",
-  "details_url": "https://claimfinder.greyridgesignals.ai/s/ss-clay-county-public-health-center-data-privacy-settlement",
-  "source": "SettleSignal"
- },
- {
   "name": "American Renal Management Data Breach Settlement",
   "deadline": "2026-12-21",
   "official_url": "https://forms.ksacms.com/efiling/fr/eform/american_renal_management_claimform/new?form-version=1",
@@ -511,6 +504,13 @@
   "source": "SettleSignal"
  },
  {
+  "name": "DISA Global Solutions Data Breach Settlement",
+  "deadline": "2027-01-25",
+  "official_url": "https://forms.ksacms.com/efiling/fr/eform/bachman_v_disa_claimform/new",
+  "details_url": "https://claimfinder.greyridgesignals.ai/s/ss-disa-global-solutions-data-breach-settlement",
+  "source": "SettleSignal"
+ },
+ {
   "name": "Dental Intelligence LocalMed Portal Privacy Settlement",
   "deadline": "2027-01-25",
   "official_url": "https://disettlement.com/form/claim",
@@ -536,6 +536,13 @@
   "deadline": "2027-01-27",
   "official_url": "https://forms.academymortgagesettlement.com/efiling/fr/eform/sternetal_v_academymortgagecorporation_claimform/new?form-version=1",
   "details_url": "https://claimfinder.greyridgesignals.ai/s/ss-academy-mortgage-corporation-data-breach-settlement",
+  "source": "SettleSignal"
+ },
+ {
+  "name": "Mosquito Squad Unwanted Prerecorded Calls (TCPA) Class Action Settlement",
+  "deadline": "2027-01-27",
+  "official_url": "https://forms.ksacms.com/efiling/fr/eform/lenorowitz_v_mosquitosquad_claimform/new?form-version=1",
+  "details_url": "https://claimfinder.greyridgesignals.ai/s/ss-mosquito-squad-unwanted-prerecorded-calls-tcpa-class-action-settlement",
   "source": "SettleSignal"
  },
  {
@@ -585,6 +592,13 @@
   "deadline": "2027-02-01",
   "official_url": "https://www.namesearchclassaction.com/form/claim",
   "details_url": "https://claimfinder.greyridgesignals.ai/s/ss-spokeo-name-search-teaser-profile-settlement-kellman-v-spokeo",
+  "source": "SettleSignal"
+ },
+ {
+  "name": "The Visiting Nurse Association of Texas Data Breach Settlement",
+  "deadline": "2027-02-01",
+  "official_url": "https://www.vnaoftexasdatasettlement.com/submit-claim",
+  "details_url": "https://claimfinder.greyridgesignals.ai/s/ss-the-visiting-nurse-association-of-texas-data-breach-settlement",
   "source": "SettleSignal"
  },
  {
@@ -658,6 +672,13 @@
   "source": "SettleSignal"
  },
  {
+  "name": "Baltimore Medical System Data Breach Settlement",
+  "deadline": "2027-02-11",
+  "official_url": "https://forms.BMSDataIncidentSettlement.com/efiling/fr/tform/baltimoremedicalsysteminc_claimform/new?form-version=1",
+  "details_url": "https://claimfinder.greyridgesignals.ai/s/ss-baltimore-medical-system-data-breach-settlement",
+  "source": "SettleSignal"
+ },
+ {
   "name": "Covenant Health Data Breach Settlement",
   "deadline": "2027-02-11",
   "official_url": "https://forms.ksacms.com/efiling/fr/tform/covenanthealth_claimform/new?form-version=1",
@@ -726,6 +747,13 @@
   "official_url": "https://www.accessiberefund.com/claims",
   "details_url": "https://claimfinder.greyridgesignals.ai/s/ftc-accessibe-settlement",
   "source": "FTC refund program"
+ },
+ {
+  "name": "Bigelow Tea (New York) Class Action Settlement",
+  "deadline": "2027-03-29",
+  "official_url": "https://www.nyteaclassaction.com/",
+  "details_url": "https://claimfinder.greyridgesignals.ai/s/ss-bigelow-tea-new-york-class-action-settlement",
+  "source": "SettleSignal"
  },
  {
   "name": "Kia Hyundai settlement offers cash and security upgrades to owners",

@@ -1,6 +1,6 @@
 # Open class action settlements
 
-113 open US class action settlements, soonest claim deadline first. Updated 2026-12-19 by an automated daily job.
+117 open US class action settlements, soonest claim deadline first. Updated 2026-12-20 by an automated daily job.
 
 Browse them at **[ClaimFinder: open settlements by deadline](https://claimfinder.greyridgesignals.ai/settlements)**, or use [`settlements.csv`](settlements.csv) or [`settlements.json`](settlements.json).
 
@@ -8,7 +8,6 @@ Always confirm the deadline and rules on the official settlement site before fil
 
 | Deadline | Settlement | Official site |
 |---|---|---|
-| 2026-12-20 | [Clay County Public Health Center Data Privacy Settlement](https://claimfinder.greyridgesignals.ai/s/ss-clay-county-public-health-center-data-privacy-settlement) | [official site](https://ccphcclassaction.com/submit-claim) |
 | 2026-12-21 | [American Renal Management Data Breach Settlement](https://claimfinder.greyridgesignals.ai/s/ss-american-renal-management-data-breach-settlement) | [official site](https://forms.ksacms.com/efiling/fr/eform/american_renal_management_claimform/new?form-version=1) |
 | 2026-12-21 | [Asure Software Biometric Timeclock Settlement (Illinois)](https://claimfinder.greyridgesignals.ai/s/ss-asure-software-biometric-timeclock-settlement-illinois) | [official site](https://asurebipasettlement.com/form/claim) |
 | 2026-12-21 | [Benworth Capital Partners Data Breach Settlement](https://claimfinder.greyridgesignals.ai/s/ss-benworth-capital-partners-data-breach-settlement) | [official site](https://benworthdatasettlement.com/form/claim/) |
@@ -81,10 +80,12 @@ Always confirm the deadline and rules on the official settlement site before fil
 | 2027-01-22 | [Warner Music Group Data Breach Settlement](https://claimfinder.greyridgesignals.ai/s/ss-warner-music-group-data-breach-settlement) | [official site](https://wmgdatasettlement.pnclassaction.com) |
 | 2027-01-24 | [UI Community HomeCare Data Breach Settlement](https://claimfinder.greyridgesignals.ai/s/ss-ui-community-homecare-data-breach-settlement) | [official site](https://homecaredataincident.com/submit-claim) |
 | 2027-01-25 | [Cornwell Quality Tools Data Breach Settlement](https://claimfinder.greyridgesignals.ai/s/ss-cornwell-quality-tools-data-breach-settlement) | [official site](https://cqtcybersettlement.com/form/claim) |
+| 2027-01-25 | [DISA Global Solutions Data Breach Settlement](https://claimfinder.greyridgesignals.ai/s/ss-disa-global-solutions-data-breach-settlement) | [official site](https://forms.ksacms.com/efiling/fr/eform/bachman_v_disa_claimform/new) |
 | 2027-01-25 | [Dental Intelligence LocalMed Portal Privacy Settlement](https://claimfinder.greyridgesignals.ai/s/ss-dental-intelligence-localmed-portal-privacy-settlement) | [official site](https://disettlement.com/form/claim) |
 | 2027-01-25 | [Gateway Community Services Data Breach Settlement](https://claimfinder.greyridgesignals.ai/s/ss-gateway-community-services-data-breach-settlement) | [official site](https://gatewaydataincidentsettlement.com/form/claim) |
 | 2027-01-26 | [Doctors Imaging Group Data Breach Settlement](https://claimfinder.greyridgesignals.ai/s/ss-doctors-imaging-group-data-breach-settlement) | [official site](https://digdatasettlement.com/claim) |
 | 2027-01-27 | [Academy Mortgage Corporation Data Breach Settlement](https://claimfinder.greyridgesignals.ai/s/ss-academy-mortgage-corporation-data-breach-settlement) | [official site](https://forms.academymortgagesettlement.com/efiling/fr/eform/sternetal_v_academymortgagecorporation_claimform/new?form-version=1) |
+| 2027-01-27 | [Mosquito Squad Unwanted Prerecorded Calls (TCPA) Class Action Settlement](https://claimfinder.greyridgesignals.ai/s/ss-mosquito-squad-unwanted-prerecorded-calls-tcpa-class-action-settlement) | [official site](https://forms.ksacms.com/efiling/fr/eform/lenorowitz_v_mosquitosquad_claimform/new?form-version=1) |
 | 2027-01-27 | [Pediatric Otolaryngology Head & Neck Surgery Associates Data Breach Settlement](https://claimfinder.greyridgesignals.ai/s/ss-pediatric-otolaryngology-head-neck-surgery-associates-data-b-92e700) | [official site](https://pohnssettlement.com/form/claim) |
 | 2027-01-28 | [Lakeside Pediatric Data Breach Settlement](https://claimfinder.greyridgesignals.ai/s/ss-lakeside-pediatric-data-breach-settlement) | [official site](https://lakesidesettlement.com/form/claim) |
 | 2027-01-29 | [Allstate Arizona Depreciation Settlement](https://claimfinder.greyridgesignals.ai/s/ss-allstate-arizona-depreciation-settlement) | [official site](https://www.hernandezdepreciationsettlement.com/submit-claim) |
@@ -92,6 +93,7 @@ Always confirm the deadline and rules on the official settlement site before fil
 | 2027-02-01 | [Bigfork Valley Hospital Data Breach Settlement (Schaefer v. Bigfork)](https://claimfinder.greyridgesignals.ai/s/ss-bigfork-valley-hospital-data-breach-settlement-schaefer-v-bigfork) | [official site](https://bigforkvalleydatasettlement.com/form/claim/) |
 | 2027-02-01 | [Johnson Controls Data Breach Settlement](https://claimfinder.greyridgesignals.ai/s/ss-johnson-controls-data-breach-settlement) | [official site](https://forms.ksacms.com/efiling/fr/eform/johnsoncontrolsincidentadministration_claimform/new?form-version=1) |
 | 2027-02-01 | [Spokeo Name Search Teaser Profile Settlement (Kellman v. Spokeo)](https://claimfinder.greyridgesignals.ai/s/ss-spokeo-name-search-teaser-profile-settlement-kellman-v-spokeo) | [official site](https://www.namesearchclassaction.com/form/claim) |
+| 2027-02-01 | [The Visiting Nurse Association of Texas Data Breach Settlement](https://claimfinder.greyridgesignals.ai/s/ss-the-visiting-nurse-association-of-texas-data-breach-settlement) | [official site](https://www.vnaoftexasdatasettlement.com/submit-claim) |
 | 2027-02-01 | [Yuma Regional Medical Center Data Breach Settlement](https://claimfinder.greyridgesignals.ai/s/ss-yuma-regional-medical-center-data-breach-settlement) | [official site](https://yumasettlement.pnclassaction.com/) |
 | 2027-02-03 | [Quatrro Business Support Services Data Breach Settlement](https://claimfinder.greyridgesignals.ai/s/ss-quatrro-business-support-services-data-breach-settlement) | [official site](https://quatrrodatasettlement.com/form/claim) |
 | 2027-02-04 | [Gunton Corporation TCPA Calls Settlement](https://claimfinder.greyridgesignals.ai/s/ss-gunton-corporation-tcpa-calls-settlement) | [official site](https://forms.ksacms.com/efiling/fr/tform/newell_v_guntoncorporation_claimform/new?form-version=1) |
@@ -102,6 +104,7 @@ Always confirm the deadline and rules on the official settlement site before fil
 | 2027-02-10 | [Coffee Bean & Tea Leaf Data Breach Settlement](https://claimfinder.greyridgesignals.ai/s/ss-coffee-bean-tea-leaf-data-breach-settlement) | [official site](https://internationalcoffeesettlement.com/form/claim) |
 | 2027-02-10 | [Non-Bank ATM Surcharge Settlement](https://claimfinder.greyridgesignals.ai/s/nonbank-atm-surcharge) | [official site](https://www.nonbankatmsurchargesettlement.com/) |
 | 2027-02-11 | [Adams Toyota ResistAll/EnviroGuard Add-On Settlement](https://claimfinder.greyridgesignals.ai/s/ss-adams-toyota-resistallenviroguard-add-on-settlement) | [official site](https://adamsautosettlement.com/form/claim/) |
+| 2027-02-11 | [Baltimore Medical System Data Breach Settlement](https://claimfinder.greyridgesignals.ai/s/ss-baltimore-medical-system-data-breach-settlement) | [official site](https://forms.BMSDataIncidentSettlement.com/efiling/fr/tform/baltimoremedicalsysteminc_claimform/new?form-version=1) |
 | 2027-02-11 | [Covenant Health Data Breach Settlement](https://claimfinder.greyridgesignals.ai/s/ss-covenant-health-data-breach-settlement) | [official site](https://forms.ksacms.com/efiling/fr/tform/covenanthealth_claimform/new?form-version=1) |
 | 2027-02-16 | [BuyAlerts Unwanted Text Messages Settlement](https://claimfinder.greyridgesignals.ai/s/ss-buyalerts-unwanted-text-messages-settlement) | [official site](https://forms.ksacms.com/efiling/fr/eform/buyalertstcpasettlement_claimform/new?form-version=1) |
 | 2027-02-16 | [Heritage Holdings L.P. Data Breach Settlement (Hellwege v. Heritage Holdings)](https://claimfinder.greyridgesignals.ai/s/ss-heritage-holdings-lp-data-breach-settlement-hellwege-v-herit-ab8cb2) | [official site](https://hhdatasettlement.com/form/claim) |
@@ -112,6 +115,7 @@ Always confirm the deadline and rules on the official settlement site before fil
 | 2027-03-12 | [Colibri Group Video Privacy Settlement](https://claimfinder.greyridgesignals.ai/s/ss-colibri-group-video-privacy-settlement) | [official site](https://cgvppaclassactionsettlement.com/form/claim) |
 | 2027-03-15 | [Tenet Healthcare Tracking Pixel Privacy Settlement](https://claimfinder.greyridgesignals.ai/s/ss-tenet-healthcare-tracking-pixel-privacy-settlement) | [official site](https://tenetpixelsettlement.com/form/claim) |
 | 2027-03-17 | [accessiBe](https://claimfinder.greyridgesignals.ai/s/ftc-accessibe-settlement) | [official site](https://www.accessiberefund.com/claims) |
+| 2027-03-29 | [Bigelow Tea (New York) Class Action Settlement](https://claimfinder.greyridgesignals.ai/s/ss-bigelow-tea-new-york-class-action-settlement) | [official site](https://www.nyteaclassaction.com/) |
 | 2027-03-31 | [Kia Hyundai settlement offers cash and security upgrades to owners](https://claimfinder.greyridgesignals.ai/s/ss-kia-hyundai-settlement-offers-cash-and-security-upgrades-to-owners) | [official site](https://www.hkmultistateimmobilizersettlement.com/submit-claim) |
 | 2027-04-08 | [Hyundai and Kia Airbag Control Unit Settlement (ZF-TRW)](https://claimfinder.greyridgesignals.ai/s/hyundai-kia-airbag-ecu) | [official site](https://www.acusettlement.com/hyundaikia) |
 | 2027-05-03 | [Natera Genetic Screening Test Billing Settlement](https://claimfinder.greyridgesignals.ai/s/ss-natera-genetic-screening-test-billing-settlement) | [official site](https://forms.ksacms.com/efiling/fr/eform/calcaterra_v_natera_claimform/new?form-version=1) |
