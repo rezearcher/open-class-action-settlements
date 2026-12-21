@@ -1,6 +1,6 @@
 # Open class action settlements
 
-117 open US class action settlements, soonest claim deadline first. Updated 2026-12-20 by an automated daily job.
+108 open US class action settlements, soonest claim deadline first. Updated 2026-12-21 by an automated daily job.
 
 Browse them at **[ClaimFinder: open settlements by deadline](https://claimfinder.greyridgesignals.ai/settlements)**, or use [`settlements.csv`](settlements.csv) or [`settlements.json`](settlements.json).
 
@@ -8,16 +8,7 @@ Always confirm the deadline and rules on the official settlement site before fil
 
 | Deadline | Settlement | Official site |
 |---|---|---|
-| 2026-12-21 | [American Renal Management Data Breach Settlement](https://claimfinder.greyridgesignals.ai/s/ss-american-renal-management-data-breach-settlement) | [official site](https://forms.ksacms.com/efiling/fr/eform/american_renal_management_claimform/new?form-version=1) |
-| 2026-12-21 | [Asure Software Biometric Timeclock Settlement (Illinois)](https://claimfinder.greyridgesignals.ai/s/ss-asure-software-biometric-timeclock-settlement-illinois) | [official site](https://asurebipasettlement.com/form/claim) |
-| 2026-12-21 | [Benworth Capital Partners Data Breach Settlement](https://claimfinder.greyridgesignals.ai/s/ss-benworth-capital-partners-data-breach-settlement) | [official site](https://benworthdatasettlement.com/form/claim/) |
-| 2026-12-21 | [ConnectAmerica.com Prerecorded Call Settlement](https://claimfinder.greyridgesignals.ai/s/ss-connectamericacom-prerecorded-call-settlement) | [official site](https://forms.ksacms.com/efiling/fr/eform/felix_v_connectamericallc_claimform/new?form-version=1) |
-| 2026-12-21 | [Educational Computer Systems Data Breach Settlement](https://claimfinder.greyridgesignals.ai/s/ss-educational-computer-systems-data-breach-settlement) | [official site](https://www.datasettlementecsi.com/submit-claim) |
-| 2026-12-21 | [Etairos Health Data Breach Settlement](https://claimfinder.greyridgesignals.ai/s/ss-etairos-health-data-breach-settlement) | [official site](https://etairoshealthsettlement.com/form/claim) |
-| 2026-12-21 | [Hospital Español Auxilio Mutuo Data Breach Settlement](https://claimfinder.greyridgesignals.ai/s/ss-hospital-espanol-auxilio-mutuo-data-breach-settlement) | [official site](https://forms.hospitalespanolauxiliosettlement.com/efiling/fr/tform/hospitalespanolauxiliosettlement_claimform/new?form-version=1&fr-wizard-page=section-1) |
 | 2026-12-21 | [Kroger Savings Club Settlement](https://claimfinder.greyridgesignals.ai/s/kroger-savings-club) | [official site](https://www.krogersavingsclubsettlement.com/) |
-| 2026-12-21 | [Smartphone AI Settlement (Apple Siri Apple Intelligence iPhone)](https://claimfinder.greyridgesignals.ai/s/ss-smartphone-ai-settlement-apple-siri-apple-intelligence-iphone) | [official site](https://aplsconnect.com/smartphoneaisettlement/) |
-| 2026-12-21 | [Telmate / ViaPath Technologies Data Breach Settlement (Cooper v. Telmate)](https://claimfinder.greyridgesignals.ai/s/ss-telmate-viapath-technologies-data-breach-settlement-cooper-v-telmate) | [official site](https://forms.ksacms.com/efiling/fr/eform/cooper_v_telmate_claimform/new?form-version=1) |
 | 2026-12-22 | [Electronics for Imaging Data Breach Settlement](https://claimfinder.greyridgesignals.ai/s/ss-electronics-for-imaging-data-breach-settlement) | [official site](https://efidatasettlement.com/form/claim) |
 | 2026-12-22 | [Nevro Corp Data Breach Settlement](https://claimfinder.greyridgesignals.ai/s/ss-nevro-corp-data-breach-settlement) | [official site](https://nevrocorpdataincidentsettlement.com/form/claim) |
 | 2026-12-22 | [Six Flags Online Ticket Processing Fee Settlement (California)](https://claimfinder.greyridgesignals.ai/s/ss-six-flags-online-ticket-processing-fee-settlement-california) | [official site](https://www.knottsgreatamericasettlement.com/submit-claim) |
