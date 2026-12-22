@@ -1,6 +1,6 @@
 # Open class action settlements
 
-108 open US class action settlements, soonest claim deadline first. Updated 2026-12-21 by an automated daily job.
+103 open US class action settlements, soonest claim deadline first. Updated 2026-12-22 by an automated daily job.
 
 Browse them at **[ClaimFinder: open settlements by deadline](https://claimfinder.greyridgesignals.ai/settlements)**, or use [`settlements.csv`](settlements.csv) or [`settlements.json`](settlements.json).
 
@@ -8,11 +8,6 @@ Always confirm the deadline and rules on the official settlement site before fil
 
 | Deadline | Settlement | Official site |
 |---|---|---|
-| 2026-12-21 | [Kroger Savings Club Settlement](https://claimfinder.greyridgesignals.ai/s/kroger-savings-club) | [official site](https://www.krogersavingsclubsettlement.com/) |
-| 2026-12-22 | [Electronics for Imaging Data Breach Settlement](https://claimfinder.greyridgesignals.ai/s/ss-electronics-for-imaging-data-breach-settlement) | [official site](https://efidatasettlement.com/form/claim) |
-| 2026-12-22 | [Nevro Corp Data Breach Settlement](https://claimfinder.greyridgesignals.ai/s/ss-nevro-corp-data-breach-settlement) | [official site](https://nevrocorpdataincidentsettlement.com/form/claim) |
-| 2026-12-22 | [Six Flags Online Ticket Processing Fee Settlement (California)](https://claimfinder.greyridgesignals.ai/s/ss-six-flags-online-ticket-processing-fee-settlement-california) | [official site](https://www.knottsgreatamericasettlement.com/submit-claim) |
-| 2026-12-22 | [TRC Staffing Services Data Breach Settlement](https://claimfinder.greyridgesignals.ai/s/ss-trc-staffing-services-data-breach-settlement) | [official site](https://forms.ksacms.com/efiling/fr/eform/trc_staffing_services_claimform/new?form-version=1) |
 | 2026-12-23 | [Jefferson-Blount-St. Clair Mental Health Authority Data Breach Settlement](https://claimfinder.greyridgesignals.ai/s/ss-jefferson-blount-st-clair-mental-health-authority-data-breac-459b1f) | [official site](https://www.jbssettlement.com/Login) |
 | 2026-12-24 | [Antigo Construction Data Breach Settlement](https://claimfinder.greyridgesignals.ai/s/ss-antigo-construction-data-breach-settlement) | [official site](https://www.antigodatabreachsettlement.com/kubacki-v-antigo-claim-form-login/) |
 | 2026-12-24 | [CBIZ Benefits & Insurance Services Data Breach Settlement](https://claimfinder.greyridgesignals.ai/s/ss-cbiz-benefits-insurance-services-data-breach-settlement) | [official site](https://cbizdatabreachsettlement.com/form/claim) |
