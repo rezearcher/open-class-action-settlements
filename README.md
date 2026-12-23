@@ -1,6 +1,6 @@
 # Open class action settlements
 
-103 open US class action settlements, soonest claim deadline first. Updated 2026-12-22 by an automated daily job.
+102 open US class action settlements, soonest claim deadline first. Updated 2026-12-23 by an automated daily job.
 
 Browse them at **[ClaimFinder: open settlements by deadline](https://claimfinder.greyridgesignals.ai/settlements)**, or use [`settlements.csv`](settlements.csv) or [`settlements.json`](settlements.json).
 
@@ -8,7 +8,6 @@ Always confirm the deadline and rules on the official settlement site before fil
 
 | Deadline | Settlement | Official site |
 |---|---|---|
-| 2026-12-23 | [Jefferson-Blount-St. Clair Mental Health Authority Data Breach Settlement](https://claimfinder.greyridgesignals.ai/s/ss-jefferson-blount-st-clair-mental-health-authority-data-breac-459b1f) | [official site](https://www.jbssettlement.com/Login) |
 | 2026-12-24 | [Antigo Construction Data Breach Settlement](https://claimfinder.greyridgesignals.ai/s/ss-antigo-construction-data-breach-settlement) | [official site](https://www.antigodatabreachsettlement.com/kubacki-v-antigo-claim-form-login/) |
 | 2026-12-24 | [CBIZ Benefits & Insurance Services Data Breach Settlement](https://claimfinder.greyridgesignals.ai/s/ss-cbiz-benefits-insurance-services-data-breach-settlement) | [official site](https://cbizdatabreachsettlement.com/form/claim) |
 | 2026-12-24 | [Coast Dental Services Unwanted Texts Settlement](https://claimfinder.greyridgesignals.ai/s/ss-coast-dental-services-unwanted-texts-settlement) | [official site](https://chavianocoastdentalservices.claims-administrator.com) |
