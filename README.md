@@ -1,6 +1,6 @@
 # Open class action settlements
 
-102 open US class action settlements, soonest claim deadline first. Updated 2026-12-23 by an automated daily job.
+98 open US class action settlements, soonest claim deadline first. Updated 2026-12-24 by an automated daily job.
 
 Browse them at **[ClaimFinder: open settlements by deadline](https://claimfinder.greyridgesignals.ai/settlements)**, or use [`settlements.csv`](settlements.csv) or [`settlements.json`](settlements.json).
 
@@ -8,10 +8,6 @@ Always confirm the deadline and rules on the official settlement site before fil
 
 | Deadline | Settlement | Official site |
 |---|---|---|
-| 2026-12-24 | [Antigo Construction Data Breach Settlement](https://claimfinder.greyridgesignals.ai/s/ss-antigo-construction-data-breach-settlement) | [official site](https://www.antigodatabreachsettlement.com/kubacki-v-antigo-claim-form-login/) |
-| 2026-12-24 | [CBIZ Benefits & Insurance Services Data Breach Settlement](https://claimfinder.greyridgesignals.ai/s/ss-cbiz-benefits-insurance-services-data-breach-settlement) | [official site](https://cbizdatabreachsettlement.com/form/claim) |
-| 2026-12-24 | [Coast Dental Services Unwanted Texts Settlement](https://claimfinder.greyridgesignals.ai/s/ss-coast-dental-services-unwanted-texts-settlement) | [official site](https://chavianocoastdentalservices.claims-administrator.com) |
-| 2026-12-24 | [Fairmont Federal Credit Union Data Breach Settlement](https://claimfinder.greyridgesignals.ai/s/ss-fairmont-federal-credit-union-data-breach-settlement) | [official site](https://forms.ksacms.com/efiling/fr/tform/ffcudatasettlement_claimform/new?form-version=1) |
 | 2026-12-28 | [Arizona Labor Force Data Breach Settlement](https://claimfinder.greyridgesignals.ai/s/ss-arizona-labor-force-data-breach-settlement) | [official site](https://azlaborforcesettlement.com/form/claim) |
 | 2026-12-28 | [Chimienti & Associates Data Breach Settlement](https://claimfinder.greyridgesignals.ai/s/ss-chimienti-associates-data-breach-settlement) | [official site](https://chimientidatasettlement.com/form/claim) |
 | 2026-12-28 | [Equifax Fair Credit Reporting Act Settlement](https://claimfinder.greyridgesignals.ai/s/equifax-fcra) | [official site](https://equifaxfaircreditreportingsettlement.com/) |
