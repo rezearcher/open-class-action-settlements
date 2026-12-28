@@ -1,19 +1,5 @@
 [
  {
-  "name": "Arizona Labor Force Data Breach Settlement",
-  "deadline": "2026-12-28",
-  "official_url": "https://azlaborforcesettlement.com/form/claim",
-  "details_url": "https://claimfinder.greyridgesignals.ai/s/ss-arizona-labor-force-data-breach-settlement",
-  "source": "SettleSignal"
- },
- {
-  "name": "Chimienti & Associates Data Breach Settlement",
-  "deadline": "2026-12-28",
-  "official_url": "https://chimientidatasettlement.com/form/claim",
-  "details_url": "https://claimfinder.greyridgesignals.ai/s/ss-chimienti-associates-data-breach-settlement",
-  "source": "SettleSignal"
- },
- {
   "name": "Equifax Fair Credit Reporting Act Settlement",
   "deadline": "2026-12-28",
   "official_url": "https://equifaxfaircreditreportingsettlement.com/",
@@ -21,67 +7,11 @@
   "source": "Settlement administrator"
  },
  {
-  "name": "Grayback Forestry Data Breach Settlement",
-  "deadline": "2026-12-28",
-  "official_url": "https://graybackforestrydatasettlement.com/form/claim",
-  "details_url": "https://claimfinder.greyridgesignals.ai/s/ss-grayback-forestry-data-breach-settlement",
-  "source": "SettleSignal"
- },
- {
-  "name": "Howard and Company Data Breach Settlement",
-  "deadline": "2026-12-28",
-  "official_url": "https://howardandcodataincident.com/form/claim",
-  "details_url": "https://claimfinder.greyridgesignals.ai/s/ss-howard-and-company-data-breach-settlement",
-  "source": "SettleSignal"
- },
- {
-  "name": "Hyundai Sonata Plug-In Hybrid Battery Repair Delay Settlement",
-  "deadline": "2026-12-28",
-  "official_url": "https://www.hvbatteryrepairsettlement.com/submit-claim",
-  "details_url": "https://claimfinder.greyridgesignals.ai/s/ss-hyundai-sonata-plug-in-hybrid-battery-repair-delay-settlement",
-  "source": "SettleSignal"
- },
- {
-  "name": "Kelly & Associates Insurance Group Data Breach Settlement",
-  "deadline": "2026-12-28",
-  "official_url": "https://forms.kellybenefitssettlement.com/efiling/fr/eform/kellybenefitsdatabreachlitigation_claimform/new?form-version=1",
-  "details_url": "https://claimfinder.greyridgesignals.ai/s/ss-kelly-associates-insurance-group-data-breach-settlement",
-  "source": "SettleSignal"
- },
- {
-  "name": "Missouri Delta Medical Center Patient Portal Privacy Settlement",
-  "deadline": "2026-12-28",
-  "official_url": "https://www.mdmcpixelsettlement.com/doe-v-missouri-claim-form-login/",
-  "details_url": "https://claimfinder.greyridgesignals.ai/s/ss-missouri-delta-medical-center-patient-portal-privacy-settlement",
-  "source": "SettleSignal"
- },
- {
-  "name": "Mixbook Deceptive Discount Pricing Settlement",
-  "deadline": "2026-12-28",
-  "official_url": "https://www.mbpricingsettlement.com/submit-claim",
-  "details_url": "https://claimfinder.greyridgesignals.ai/s/ss-mixbook-deceptive-discount-pricing-settlement",
-  "source": "SettleSignal"
- },
- {
   "name": "Park Dental Data Security Settlement",
   "deadline": "2026-12-28",
   "official_url": "https://www.parkdentaldatasecuritysettlement.com/",
   "details_url": "https://claimfinder.greyridgesignals.ai/s/park-dental-data",
   "source": "Settlement administrator"
- },
- {
-  "name": "Prime Healthcare Website Tracking Pixel Settlement",
-  "deadline": "2026-12-28",
-  "official_url": "https://forms.ksacms.com/efiling/fr/tform/doe_v_primehealthcareservices_claimform/new?form-version=1",
-  "details_url": "https://claimfinder.greyridgesignals.ai/s/ss-prime-healthcare-website-tracking-pixel-settlement",
-  "source": "SettleSignal"
- },
- {
-  "name": "Sherr Puttmann Akins Lamb Data Breach Settlement",
-  "deadline": "2026-12-28",
-  "official_url": "https://www.spaldataincident.com/form/claim",
-  "details_url": "https://claimfinder.greyridgesignals.ai/s/ss-sherr-puttmann-akins-lamb-data-breach-settlement",
-  "source": "SettleSignal"
  },
  {
   "name": "Cardiology Associates of Mobile Data Breach Settlement",

@@ -1,6 +1,6 @@
 # Open class action settlements
 
-103 open US class action settlements, soonest claim deadline first. Updated 2026-12-27 by an automated daily job.
+93 open US class action settlements, soonest claim deadline first. Updated 2026-12-28 by an automated daily job.
 
 Browse them at **[ClaimFinder: open settlements by deadline](https://claimfinder.greyridgesignals.ai/settlements)**, or use [`settlements.csv`](settlements.csv) or [`settlements.json`](settlements.json).
 
@@ -8,18 +8,8 @@ Always confirm the deadline and rules on the official settlement site before fil
 
 | Deadline | Settlement | Official site |
 |---|---|---|
-| 2026-12-28 | [Arizona Labor Force Data Breach Settlement](https://claimfinder.greyridgesignals.ai/s/ss-arizona-labor-force-data-breach-settlement) | [official site](https://azlaborforcesettlement.com/form/claim) |
-| 2026-12-28 | [Chimienti & Associates Data Breach Settlement](https://claimfinder.greyridgesignals.ai/s/ss-chimienti-associates-data-breach-settlement) | [official site](https://chimientidatasettlement.com/form/claim) |
 | 2026-12-28 | [Equifax Fair Credit Reporting Act Settlement](https://claimfinder.greyridgesignals.ai/s/equifax-fcra) | [official site](https://equifaxfaircreditreportingsettlement.com/) |
-| 2026-12-28 | [Grayback Forestry Data Breach Settlement](https://claimfinder.greyridgesignals.ai/s/ss-grayback-forestry-data-breach-settlement) | [official site](https://graybackforestrydatasettlement.com/form/claim) |
-| 2026-12-28 | [Howard and Company Data Breach Settlement](https://claimfinder.greyridgesignals.ai/s/ss-howard-and-company-data-breach-settlement) | [official site](https://howardandcodataincident.com/form/claim) |
-| 2026-12-28 | [Hyundai Sonata Plug-In Hybrid Battery Repair Delay Settlement](https://claimfinder.greyridgesignals.ai/s/ss-hyundai-sonata-plug-in-hybrid-battery-repair-delay-settlement) | [official site](https://www.hvbatteryrepairsettlement.com/submit-claim) |
-| 2026-12-28 | [Kelly & Associates Insurance Group Data Breach Settlement](https://claimfinder.greyridgesignals.ai/s/ss-kelly-associates-insurance-group-data-breach-settlement) | [official site](https://forms.kellybenefitssettlement.com/efiling/fr/eform/kellybenefitsdatabreachlitigation_claimform/new?form-version=1) |
-| 2026-12-28 | [Missouri Delta Medical Center Patient Portal Privacy Settlement](https://claimfinder.greyridgesignals.ai/s/ss-missouri-delta-medical-center-patient-portal-privacy-settlement) | [official site](https://www.mdmcpixelsettlement.com/doe-v-missouri-claim-form-login/) |
-| 2026-12-28 | [Mixbook Deceptive Discount Pricing Settlement](https://claimfinder.greyridgesignals.ai/s/ss-mixbook-deceptive-discount-pricing-settlement) | [official site](https://www.mbpricingsettlement.com/submit-claim) |
 | 2026-12-28 | [Park Dental Data Security Settlement](https://claimfinder.greyridgesignals.ai/s/park-dental-data) | [official site](https://www.parkdentaldatasecuritysettlement.com/) |
-| 2026-12-28 | [Prime Healthcare Website Tracking Pixel Settlement](https://claimfinder.greyridgesignals.ai/s/ss-prime-healthcare-website-tracking-pixel-settlement) | [official site](https://forms.ksacms.com/efiling/fr/tform/doe_v_primehealthcareservices_claimform/new?form-version=1) |
-| 2026-12-28 | [Sherr Puttmann Akins Lamb Data Breach Settlement](https://claimfinder.greyridgesignals.ai/s/ss-sherr-puttmann-akins-lamb-data-breach-settlement) | [official site](https://www.spaldataincident.com/form/claim) |
 | 2026-12-29 | [Cardiology Associates of Mobile Data Breach Settlement](https://claimfinder.greyridgesignals.ai/s/ss-cardiology-associates-of-mobile-data-breach-settlement) | [official site](https://forms.cardiologydataincident.com/efiling/fr/eform/cardiologydataincident_claimform/new?form-version=1&fr-wizard-page=section-1) |
 | 2026-12-29 | [GoodRx Holdings Privacy Settlement](https://claimfinder.greyridgesignals.ai/s/goodrx-privacy) | [official site](https://www.goodrxprivacysettlement.com/) |
 | 2026-12-29 | [Sirva Relocation Data Breach Settlement](https://claimfinder.greyridgesignals.ai/s/ss-sirva-relocation-data-breach-settlement) | [official site](https://sirvadatasettlement.com/form/claim) |
