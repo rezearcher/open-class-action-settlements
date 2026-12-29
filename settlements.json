@@ -1,38 +1,10 @@
 [
  {
-  "name": "Equifax Fair Credit Reporting Act Settlement",
-  "deadline": "2026-12-28",
-  "official_url": "https://equifaxfaircreditreportingsettlement.com/",
-  "details_url": "https://claimfinder.greyridgesignals.ai/s/equifax-fcra",
-  "source": "Settlement administrator"
- },
- {
-  "name": "Park Dental Data Security Settlement",
-  "deadline": "2026-12-28",
-  "official_url": "https://www.parkdentaldatasecuritysettlement.com/",
-  "details_url": "https://claimfinder.greyridgesignals.ai/s/park-dental-data",
-  "source": "Settlement administrator"
- },
- {
-  "name": "Cardiology Associates of Mobile Data Breach Settlement",
-  "deadline": "2026-12-29",
-  "official_url": "https://forms.cardiologydataincident.com/efiling/fr/eform/cardiologydataincident_claimform/new?form-version=1&fr-wizard-page=section-1",
-  "details_url": "https://claimfinder.greyridgesignals.ai/s/ss-cardiology-associates-of-mobile-data-breach-settlement",
-  "source": "SettleSignal"
- },
- {
   "name": "GoodRx Holdings Privacy Settlement",
   "deadline": "2026-12-29",
   "official_url": "https://www.goodrxprivacysettlement.com/",
   "details_url": "https://claimfinder.greyridgesignals.ai/s/goodrx-privacy",
   "source": "Official settlement site"
- },
- {
-  "name": "Sirva Relocation Data Breach Settlement",
-  "deadline": "2026-12-29",
-  "official_url": "https://sirvadatasettlement.com/form/claim",
-  "details_url": "https://claimfinder.greyridgesignals.ai/s/ss-sirva-relocation-data-breach-settlement",
-  "source": "SettleSignal"
  },
  {
   "name": "Bauer Built Data Breach Settlement",

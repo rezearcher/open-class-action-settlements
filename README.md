@@ -1,6 +1,6 @@
 # Open class action settlements
 
-93 open US class action settlements, soonest claim deadline first. Updated 2026-12-28 by an automated daily job.
+89 open US class action settlements, soonest claim deadline first. Updated 2026-12-29 by an automated daily job.
 
 Browse them at **[ClaimFinder: open settlements by deadline](https://claimfinder.greyridgesignals.ai/settlements)**, or use [`settlements.csv`](settlements.csv) or [`settlements.json`](settlements.json).
 
@@ -8,11 +8,7 @@ Always confirm the deadline and rules on the official settlement site before fil
 
 | Deadline | Settlement | Official site |
 |---|---|---|
-| 2026-12-28 | [Equifax Fair Credit Reporting Act Settlement](https://claimfinder.greyridgesignals.ai/s/equifax-fcra) | [official site](https://equifaxfaircreditreportingsettlement.com/) |
-| 2026-12-28 | [Park Dental Data Security Settlement](https://claimfinder.greyridgesignals.ai/s/park-dental-data) | [official site](https://www.parkdentaldatasecuritysettlement.com/) |
-| 2026-12-29 | [Cardiology Associates of Mobile Data Breach Settlement](https://claimfinder.greyridgesignals.ai/s/ss-cardiology-associates-of-mobile-data-breach-settlement) | [official site](https://forms.cardiologydataincident.com/efiling/fr/eform/cardiologydataincident_claimform/new?form-version=1&fr-wizard-page=section-1) |
 | 2026-12-29 | [GoodRx Holdings Privacy Settlement](https://claimfinder.greyridgesignals.ai/s/goodrx-privacy) | [official site](https://www.goodrxprivacysettlement.com/) |
-| 2026-12-29 | [Sirva Relocation Data Breach Settlement](https://claimfinder.greyridgesignals.ai/s/ss-sirva-relocation-data-breach-settlement) | [official site](https://sirvadatasettlement.com/form/claim) |
 | 2026-12-31 | [Bauer Built Data Breach Settlement](https://claimfinder.greyridgesignals.ai/s/ss-bauer-built-data-breach-settlement) | [official site](https://bauersecurityincident.com/form/claim) |
 | 2026-12-31 | [HealthPort Datavant Pennsylvania Medical Records Fee Settlement](https://claimfinder.greyridgesignals.ai/s/ss-healthport-datavant-pennsylvania-medical-records-fee-settlement) | [official site](https://www.healthportpitsettlementpa.com/page/preclaim) |
 | 2026-12-31 | [John Deere Repair Services Antitrust Settlement](https://claimfinder.greyridgesignals.ai/s/deere-repair-antitrust) | [official site](https://www.deererepairsettlement.com/) |
