@@ -1,31 +1,10 @@
 [
  {
-  "name": "Bauer Built Data Breach Settlement",
-  "deadline": "2026-12-31",
-  "official_url": "https://bauersecurityincident.com/form/claim",
-  "details_url": "https://claimfinder.greyridgesignals.ai/s/ss-bauer-built-data-breach-settlement",
-  "source": "SettleSignal"
- },
- {
-  "name": "HealthPort Datavant Pennsylvania Medical Records Fee Settlement",
-  "deadline": "2026-12-31",
-  "official_url": "https://www.healthportpitsettlementpa.com/page/preclaim",
-  "details_url": "https://claimfinder.greyridgesignals.ai/s/ss-healthport-datavant-pennsylvania-medical-records-fee-settlement",
-  "source": "SettleSignal"
- },
- {
   "name": "John Deere Repair Services Antitrust Settlement",
   "deadline": "2026-12-31",
   "official_url": "https://www.deererepairsettlement.com/",
   "details_url": "https://claimfinder.greyridgesignals.ai/s/deere-repair-antitrust",
   "source": "Official settlement site"
- },
- {
-  "name": "Roseland Community Hospital Data Breach Settlement",
-  "deadline": "2026-12-31",
-  "official_url": "https://forms.roselandsettlement.com/efiling/fr/eform/hallvroselandcommunityhospital_claimform/new?form-version=1",
-  "details_url": "https://claimfinder.greyridgesignals.ai/s/ss-roseland-community-hospital-data-breach-settlement",
-  "source": "SettleSignal"
  },
  {
   "name": "Riverside Resort & Casino Data Breach Settlement",
