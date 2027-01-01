@@ -1,6 +1,6 @@
 # Open class action settlements
 
-85 open US class action settlements, soonest claim deadline first. Updated 2026-12-31 by an automated daily job.
+84 open US class action settlements, soonest claim deadline first. Updated 2027-01-01 by an automated daily job.
 
 Browse them at **[ClaimFinder: open settlements by deadline](https://claimfinder.greyridgesignals.ai/settlements)**, or use [`settlements.csv`](settlements.csv) or [`settlements.json`](settlements.json).
 
@@ -8,7 +8,6 @@ Always confirm the deadline and rules on the official settlement site before fil
 
 | Deadline | Settlement | Official site |
 |---|---|---|
-| 2026-12-31 | [John Deere Repair Services Antitrust Settlement](https://claimfinder.greyridgesignals.ai/s/deere-repair-antitrust) | [official site](https://www.deererepairsettlement.com/) |
 | 2027-01-04 | [Riverside Resort & Casino Data Breach Settlement](https://claimfinder.greyridgesignals.ai/s/ss-riverside-resort-casino-data-breach-settlement) | [official site](https://riversidedatasettlement.com/form/claim) |
 | 2027-01-04 | [Sonic Healthcare AMCA Data Breach Settlement](https://claimfinder.greyridgesignals.ai/s/ss-sonic-healthcare-amca-data-breach-settlement) | [official site](https://forms.amcadatabreachsettlement-saca.com/efiling/fr/eform/amcadatabreachsettlementsonic_claimform/new?form-version=1) |
 | 2027-01-05 | [SeatGeek Nevada Ticket Fees Settlement](https://claimfinder.greyridgesignals.ai/s/ss-seatgeek-nevada-ticket-fees-settlement) | [official site](https://seatgeekticketfeessettlement.com/form/claim/) |
